@@ -220,7 +220,7 @@ uv run python 05_analyze.py
 
 ## Methodological Evolution (Pilot $\rightarrow$ v1 $\rightarrow$ v2)
 
-Full details and v1-vs-v2 comparisons are documented in the [project report](<Multi-Factor%20Classification%20of%20LLM-Generated%20vs.%20Human-Written%20Essays.md>):
+Full details and v1-vs-v2 comparisons are documented in the [project report](<Multi-Factor%20Classification%20of%20LLM-Generated%20vs.%20Human-Written%20Essays%20v2.md>):
 
 * **Pilot $\rightarrow$ v1:** Fixed GMM high-dimensional covariance singularity (`diag` + regularization), XGBoost small-sample tree collapse, LabelSpreading disconnected-graph NaNs, and 3-fold calibration class floors.
 * **v1 $\rightarrow$ v2:** Injected full reading passages for `source_dependent` prompts, enforced exact counterfactual label parity between `supervised_10` and `semi_supervised`, rotated `unseen_topic` holdouts across all 8 prompts, switched `word_tfidf`/`char_tfidf` to strictly inductive per-split fitting, and aggregated seeds to 720 configurations before Type-II ANOVA.
